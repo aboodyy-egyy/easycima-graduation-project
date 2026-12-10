@@ -1,0 +1,3 @@
+-- Superseded historical file; it is intentionally not an executable schema.
+-- The canonical SQLite schema and application JOIN examples are in
+-- EasyCima_SQLite_Schema.sql. The application schema is defined in app.py.

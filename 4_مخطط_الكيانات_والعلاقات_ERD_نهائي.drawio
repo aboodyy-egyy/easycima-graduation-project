@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="EasyCima Documentation" version="24.7.17" type="device" pages="1">
+  <diagram id="easycima_4_مخطط_الكيانات_وا" name="ERD - الجداول العشرة الفعلية">
+    <mxGraphModel dx="1820" dy="1080" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1820" pageHeight="1080" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="users" value="&lt;b&gt;users&lt;/b&gt;&lt;br&gt;PK id&lt;br&gt;name, email UNIQUE&lt;br&gt;password_hash&lt;br&gt;is_admin, created_at" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="60" width="430" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="categories" value="&lt;b&gt;categories&lt;/b&gt;&lt;br&gt;PK id&lt;br&gt;name UNIQUE, icon&lt;br&gt;description, created_at" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="260" width="430" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="films" value="&lt;b&gt;films&lt;/b&gt;&lt;br&gt;PK id&lt;br&gt;FK category_id → categories.id&lt;br&gt;title, original_title, genre, year&lt;br&gt;duration_min, summary, poster&lt;br&gt;trailer_url, watch_url, views, created_at" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="610" y="50" width="510" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="actors" value="&lt;b&gt;actors&lt;/b&gt;&lt;br&gt;PK id&lt;br&gt;name UNIQUE, nationality, birth_year&lt;br&gt;bio, photo, created_at" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="610" y="340" width="510" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="film_actors" value="&lt;b&gt;film_actors&lt;/b&gt;&lt;br&gt;PK/FK film_id → films.id&lt;br&gt;PK/FK actor_id → actors.id&lt;br&gt;role_name" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1280" y="340" width="480" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="reviews" value="&lt;b&gt;reviews&lt;/b&gt;&lt;br&gt;PK id&lt;br&gt;FK film_id → films.id&lt;br&gt;FK user_id → users.id&lt;br&gt;rating CHECK 1–5, body, created_at&lt;br&gt;UNIQUE(film_id, user_id)" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1280" y="560" width="480" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="replies" value="&lt;b&gt;replies&lt;/b&gt;&lt;br&gt;PK id&lt;br&gt;FK review_id → reviews.id&lt;br&gt;FK user_id → users.id&lt;br&gt;body, created_at" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="610" y="620" width="510" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="watchlist" value="&lt;b&gt;watchlist&lt;/b&gt;&lt;br&gt;PK/FK user_id → users.id&lt;br&gt;PK/FK film_id → films.id&lt;br&gt;added_at" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="500" width="430" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="parties" value="&lt;b&gt;parties&lt;/b&gt;&lt;br&gt;PK id&lt;br&gt;FK film_id → films.id&lt;br&gt;title, hall, starts_at&lt;br&gt;seat_rows, seats_per_row, note&lt;br&gt;created_at" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="760" width="430" height="160" as="geometry" />
+        </mxCell>
+        <mxCell id="party_seats" value="&lt;b&gt;party_seats&lt;/b&gt;&lt;br&gt;PK/FK party_id → parties.id&lt;br&gt;PK seat&lt;br&gt;FK user_id → users.id&lt;br&gt;booked_at" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1280" y="850" width="480" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_1" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="categories" target="films">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_2" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="films" target="film_actors">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_3" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="actors" target="film_actors">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_4" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="users" target="reviews">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_5" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="films" target="reviews">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_6" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="reviews" target="replies">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_7" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="users" target="replies">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_8" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="users" target="watchlist">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_9" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="films" target="watchlist">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_10" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="films" target="parties">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_11" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="parties" target="party_seats">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_12" value="1 : N" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="users" target="party_seats">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

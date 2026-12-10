@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="EasyCima Documentation" version="24.7.17" type="device" pages="1">
+  <diagram id="easycima_1_مخطط_التدفق_Flow" name="مخطط التدفق - EasyCima">
+    <mxGraphModel dx="1400" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1120" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="start" value="&lt;b&gt;البداية&lt;/b&gt;&lt;br&gt;" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#FFF2CC;strokeColor=#C09000;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="610" y="30" width="160" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="home" value="&lt;b&gt;فتح EasyCima&lt;br&gt;الرئيسية وتصفح الأفلام والممثلين والتصنيفات والحفلات&lt;/b&gt;&lt;br&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#E8F1FB;strokeColor=#1F497D;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="500" y="120" width="380" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="login_choice" value="&lt;b&gt;هل سجّل المستخدم الدخول؟&lt;/b&gt;&lt;br&gt;" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#FFF2CC;strokeColor=#C09000;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="570" y="250" width="240" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="guest" value="&lt;b&gt;زائر: تصفح وبحث ومشاهدة تفاصيل المحتوى&lt;/b&gt;&lt;br&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="420" width="330" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="login" value="&lt;b&gt;تسجيل الدخول أو إنشاء حساب&lt;/b&gt;&lt;br&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#E8F1FB;strokeColor=#1F497D;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="520" y="420" width="300" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="valid" value="&lt;b&gt;بيانات الدخول صحيحة؟&lt;/b&gt;&lt;br&gt;" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#FFF2CC;strokeColor=#C09000;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="560" y="530" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="retry" value="&lt;b&gt;إعادة المحاولة&lt;/b&gt;&lt;br&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="900" y="530" width="210" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="admin_check" value="&lt;b&gt;هل الحساب إداري؟&lt;/b&gt;&lt;br&gt;" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#FFF2CC;strokeColor=#C09000;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="560" y="660" width="220" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="member" value="&lt;b&gt;عضو: تقييم 1–5، مراجعات وردود، قائمة مشاهدة، وحجز حتى 6 مقاعد&lt;/b&gt;&lt;br&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="830" width="420" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" value="&lt;b&gt;الإدارة: إدارة الأفلام والممثلين والتصنيفات والحفلات والأعضاء والمراجعات&lt;/b&gt;&lt;br&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="850" y="830" width="450" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="end" value="&lt;b&gt;النهاية&lt;/b&gt;&lt;br&gt;" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#FFF2CC;strokeColor=#C09000;fontSize=13;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="610" y="1020" width="160" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="start" target="home">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="home" target="login_choice">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_3" value="لا" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="login_choice" target="guest">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_4" value="نعم" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="login_choice" target="login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="login" target="valid">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_6" value="لا" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="valid" target="retry">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="retry" target="login">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_8" value="نعم" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="valid" target="admin_check">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_9" value="لا" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="admin_check" target="member">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_10" value="نعم" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="admin_check" target="admin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="guest" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_12" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="member" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_13" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="admin" target="end">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

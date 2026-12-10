@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="EasyCima Documentation" version="24.7.17" type="device" pages="1">
+  <diagram id="easycima_5_مخطط_قاعدة_البيا" name="SQLite Schema - ten app tables">
+    <mxGraphModel dx="1600" dy="1300" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="1300" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="users" value="&lt;b&gt;users&lt;/b&gt;&lt;br&gt;id INTEGER PK AUTOINCREMENT&lt;br&gt;name TEXT NOT NULL&lt;br&gt;email TEXT UNIQUE COLLATE NOCASE&lt;br&gt;password_hash TEXT NOT NULL&lt;br&gt;is_admin INTEGER DEFAULT 0&lt;br&gt;created_at TEXT NOT NULL" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=12;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="40" width="700" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="categories" value="&lt;b&gt;categories&lt;/b&gt;&lt;br&gt;id INTEGER PK AUTOINCREMENT&lt;br&gt;name TEXT UNIQUE NOT NULL&lt;br&gt;icon TEXT DEFAULT fa-film&lt;br&gt;description TEXT&lt;br&gt;created_at TEXT NOT NULL" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=12;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="850" y="40" width="700" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="films" value="&lt;b&gt;films&lt;/b&gt;&lt;br&gt;id INTEGER PK AUTOINCREMENT&lt;br&gt;title, original_title&lt;br&gt;category_id FK → categories.id ON DELETE SET NULL&lt;br&gt;genre, year, duration_min, summary&lt;br&gt;poster, trailer_url, watch_url&lt;br&gt;views DEFAULT 0, created_at" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=12;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="300" width="700" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="actors" value="&lt;b&gt;actors&lt;/b&gt;&lt;br&gt;id INTEGER PK AUTOINCREMENT&lt;br&gt;name TEXT UNIQUE NOT NULL&lt;br&gt;nationality, birth_year, bio, photo&lt;br&gt;created_at TEXT NOT NULL" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=12;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="850" y="300" width="700" height="185" as="geometry" />
+        </mxCell>
+        <mxCell id="film_actors" value="&lt;b&gt;film_actors&lt;/b&gt;&lt;br&gt;film_id FK → films.id ON DELETE CASCADE&lt;br&gt;actor_id FK → actors.id ON DELETE CASCADE&lt;br&gt;role_name TEXT&lt;br&gt;PRIMARY KEY (film_id, actor_id)" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=12;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="570" width="700" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="reviews" value="&lt;b&gt;reviews&lt;/b&gt;&lt;br&gt;id INTEGER PK AUTOINCREMENT&lt;br&gt;film_id FK → films.id ON DELETE CASCADE&lt;br&gt;user_id FK → users.id ON DELETE CASCADE&lt;br&gt;rating INTEGER CHECK 1–5, body TEXT&lt;br&gt;created_at TEXT, UNIQUE(film_id, user_id)" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=12;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="850" y="570" width="700" height="210" as="geometry" />
+        </mxCell>
+        <mxCell id="replies" value="&lt;b&gt;replies&lt;/b&gt;&lt;br&gt;id INTEGER PK AUTOINCREMENT&lt;br&gt;review_id FK → reviews.id ON DELETE CASCADE&lt;br&gt;user_id FK → users.id ON DELETE CASCADE&lt;br&gt;body TEXT, created_at TEXT" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=12;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="820" width="700" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="watchlist" value="&lt;b&gt;watchlist&lt;/b&gt;&lt;br&gt;user_id FK → users.id ON DELETE CASCADE&lt;br&gt;film_id FK → films.id ON DELETE CASCADE&lt;br&gt;added_at TEXT, PRIMARY KEY(user_id, film_id)" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=12;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="850" y="820" width="700" height="170" as="geometry" />
+        </mxCell>
+        <mxCell id="parties" value="&lt;b&gt;parties&lt;/b&gt;&lt;br&gt;id INTEGER PK AUTOINCREMENT&lt;br&gt;film_id FK → films.id ON DELETE CASCADE&lt;br&gt;title, hall, starts_at&lt;br&gt;seat_rows DEFAULT 6, seats_per_row DEFAULT 10&lt;br&gt;note, created_at" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=12;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="1070" width="700" height="190" as="geometry" />
+        </mxCell>
+        <mxCell id="party_seats" value="&lt;b&gt;party_seats&lt;/b&gt;&lt;br&gt;party_id FK → parties.id ON DELETE CASCADE&lt;br&gt;seat TEXT, user_id FK → users.id ON DELETE CASCADE&lt;br&gt;booked_at TEXT, PRIMARY KEY(party_id, seat)" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=12;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="850" y="1070" width="700" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_1" value="category_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="categories" target="films">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_2" value="film_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="films" target="film_actors">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_3" value="actor_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="actors" target="film_actors">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_4" value="user_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="users" target="reviews">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_5" value="film_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="films" target="reviews">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_6" value="review_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="reviews" target="replies">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_7" value="user_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="users" target="replies">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_8" value="user_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="users" target="watchlist">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_9" value="film_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="films" target="watchlist">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_10" value="film_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="films" target="parties">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_11" value="party_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="parties" target="party_seats">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_12" value="user_id" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="users" target="party_seats">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

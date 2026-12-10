@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="EasyCima Documentation" version="24.7.17" type="device" pages="1">
+  <diagram id="easycima_مخطط تدفق البيانات" name="DFD Level 0 - نطاق التطبيق الحالي">
+    <mxGraphModel dx="1250" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1250" pageHeight="1120" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="guest" value="&lt;b&gt;زائر&lt;/b&gt;&lt;br&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="100" width="220" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="member" value="&lt;b&gt;عضو مسجل&lt;/b&gt;&lt;br&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="410" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="admin" value="&lt;b&gt;إدارة المنصة&lt;/b&gt;&lt;br&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#F4F7FB;strokeColor=#375A7F;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="760" width="220" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p1" value="&lt;b&gt;1.0 الحسابات&lt;br&gt;التسجيل وتسجيل الدخول&lt;/b&gt;&lt;br&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#E8F1FB;strokeColor=#1F497D;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="360" y="80" width="280" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="p2" value="&lt;b&gt;2.0 استعراض المحتوى&lt;br&gt;الأفلام والممثلون والتصنيفات&lt;/b&gt;&lt;br&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#E8F1FB;strokeColor=#1F497D;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="360" y="270" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p3" value="&lt;b&gt;3.0 المراجعات والتفاعل&lt;br&gt;التقييم والردود وقائمة المشاهدة&lt;/b&gt;&lt;br&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#E8F1FB;strokeColor=#1F497D;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="360" y="480" width="280" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p4" value="&lt;b&gt;4.0 حفلات سينما بارتي&lt;br&gt;عرض الحفلات وحجز المقاعد&lt;/b&gt;&lt;br&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#E8F1FB;strokeColor=#1F497D;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="360" y="700" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="p5" value="&lt;b&gt;5.0 إدارة المنصة&lt;br&gt;المحتوى والأعضاء والآراء&lt;/b&gt;&lt;br&gt;" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#E8F1FB;strokeColor=#1F497D;fontSize=13;align=center;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="360" y="900" width="280" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="d1" value="&lt;b&gt;D1 users&lt;/b&gt;&lt;br&gt;حسابات الأعضاء والإدارة" style="shape=partialRectangle;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#E2F0D9;strokeColor=#548235;fontSize=12;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="800" y="40" width="330" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="d2" value="&lt;b&gt;D2 films + categories&lt;/b&gt;&lt;br&gt;الأفلام والتصنيفات" style="shape=partialRectangle;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#E2F0D9;strokeColor=#548235;fontSize=12;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="800" y="200" width="330" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="d3" value="&lt;b&gt;D3 actors + film_actors&lt;/b&gt;&lt;br&gt;الممثلون وطاقم الأفلام" style="shape=partialRectangle;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#E2F0D9;strokeColor=#548235;fontSize=12;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="800" y="360" width="330" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="d4" value="&lt;b&gt;D4 reviews + replies + watchlist&lt;/b&gt;&lt;br&gt;التقييمات والردود والقوائم" style="shape=partialRectangle;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#E2F0D9;strokeColor=#548235;fontSize=12;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="800" y="540" width="330" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="d5" value="&lt;b&gt;D5 parties + party_seats&lt;/b&gt;&lt;br&gt;الحفلات والحجوزات" style="shape=partialRectangle;whiteSpace=wrap;html=1;strokeWidth=2;fillColor=#E2F0D9;strokeColor=#548235;fontSize=12;align=center;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="800" y="760" width="330" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_1" value="تصفح وبحث" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="guest" target="p2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_2" value="طلب التسجيل" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="guest" target="p1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_3" value="بيانات الدخول" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="member" target="p1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_4" value="قراءة / حفظ الحساب" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="p1" target="d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_5" value="استعلام الأفلام والتصنيفات" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="p2" target="d2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_6" value="استعلام الممثلين والطاقم" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="p2" target="d3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_7" value="تقييم ومراجعة ورد" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="member" target="p3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_8" value="حفظ / قراءة التفاعل" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="p3" target="d4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_9" value="اختيار المقاعد" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="member" target="p4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_10" value="قراءة / حفظ الحجوزات" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="p4" target="d5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_11" value="إدارة المحتوى والأعضاء" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="admin" target="p5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_12" value="إدارة المستخدمين" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="p5" target="d1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_13" value="إدارة الأفلام والتصنيفات" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="p5" target="d2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_14" value="إدارة الممثلين والربط" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="p5" target="d3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_15" value="إدارة المراجعات والردود" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="p5" target="d4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_16" value="إدارة الحفلات والمقاعد" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="p5" target="d5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_17" value="نتائج التصفح" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="p2" target="guest">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_18" value="المراجعات والقائمة" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="p3" target="member">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_19" value="تفاصيل الحجز والتذكرة" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="p4" target="member">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_20" value="لوحة التحكم والإحصاءات" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=1.5;fontSize=11;" edge="1" parent="1" source="p5" target="admin">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
